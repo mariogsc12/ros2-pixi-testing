@@ -1,0 +1,16 @@
+[workspace]
+authors = ["Mario Gomez <m.gomez03016@gmail.com>"]
+channels = ["robostack-humble", "conda-forge"]
+name = "my_ros2_project"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+sim = "ros2 run turtlesim turtlesim_node"
+build = {cmd = "colcon build --symlink-install", inputs = ["src"]}
+clean_build = {cmd = "rm -rf build log install"}
+
+[dependencies]
+ros-humble-desktop = ">=0.10.0,<0.11"
+ros-humble-turtlesim = ">=1.4.3,<2"
+setuptools = ">=65,<70"

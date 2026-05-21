@@ -1,0 +1,8 @@
+# pixi environments
+.pixi
+!.pixi/config.toml
+
+# Ros2 build folders
+build
+install
+log
